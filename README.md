@@ -1,6 +1,8 @@
 <!-- Animated Wave Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:70a5fd,100:bf91f3&height=220&section=header&text=Bishal%20Khatri&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20.NET%20%26%20Flutter&descAlignY=60&descSize=19" alt="Bishal Khatri Header Banner" />
+  <a href="https://bishal1991.github.io/Bishal.github.io/" target="_blank">
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:70a5fd,100:bf91f3&height=220&section=header&text=Bishal%20Khatri&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20.NET%20%26%20Flutter&descAlignY=60&descSize=19" alt="Bishal Khatri Header Banner" />
+  </a>
 </div>
 
 <!-- Animated Typing Tagline -->
@@ -14,6 +16,9 @@
 
 <!-- Social & Contact Badges -->
 <div align="center">
+  <a href="https://bishal1991.github.io/Bishal.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Live%203D%20Site-f7768e?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1b27" alt="Live Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/bishal-khatri-641a9a306" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Bishal%20Khatri-70a5fd?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn" />
   </a>
