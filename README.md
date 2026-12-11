@@ -22,8 +22,8 @@
   <a href="https://www.linkedin.com/in/bishal-khatri-641a9a306" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Bishal%20Khatri-70a5fd?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn" />
   </a>
-  <a href="mailto:bk9506346@gmail.com">
-    <img src="https://img.shields.io/badge/Email-bk9506346%40gmail.com-bf91f3?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email" />
+  <a href="mailto:bk0403089@gmail.com">
+    <img src="https://img.shields.io/badge/Email-bk0403089%40gmail.com-bf91f3?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email" />
   </a>
   <a href="https://github.com/Bishal1991" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Bishal1991-38bdae?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27" alt="GitHub" />
@@ -55,7 +55,7 @@ class BishalKhatri {
 - 🌱 Currently diving deep into **.NET** & **Flutter**
 - 💻 Passionate about building responsive cross-platform apps and reliable backend services
 - 🤝 Open to collaborating on interesting software engineering projects
-- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/bishal-khatri-641a9a306) or drop a message at **bk9506346@gmail.com**
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/bishal-khatri-641a9a306) or drop a message at **bk0403089@gmail.com**
 
 <br />
 
